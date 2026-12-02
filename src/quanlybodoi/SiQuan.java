@@ -1,4 +1,4 @@
-package QuanLyBoDoi.src.quanlybodoi;
+package quanlybodoi;
 
 import java.time.LocalDate;
 
@@ -39,20 +39,26 @@ public class SiQuan extends BoDoi {
         this.namPhongHam = namPhongHam;
     }
 
-    public void chiHuy() {
-        System.out.println(getHoTen() + " dang chi huy.");
-    }
-
-    public void lapKeHoach() {
-        System.out.println(getHoTen() + " dang lap ke hoach.");
-    }
-
-    public void phanCongNhiemVu() {
-        System.out.println(getHoTen() + " dang phan cong nhiem vu.");
+    @Override
+    public void hienThiThongTin() {
+        super.hienThiThongTin();
+        System.out.println("Trinh do chuyen mon: " + trinhDoChuyenMon);
+        System.out.println("Chuyen nganh: " + chuyenNganh);
+        System.out.println("Nam phong ham: " + namPhongHam);
     }
 
     @Override
     public void thucHienNhiemVu() {
-        System.out.println("Si quan thuc hien cong tac chi huy.");
+        System.out.println("Si quan " + getHoTen() + " dang chi huy, lap ke hoach va phan cong nhiem vu.");
+    }
+
+    @Override
+    public void huanLuyen() {
+        System.out.println("Si quan " + getHoTen() + " dang to chuc va dieu hanh cong tac huan luyen.");
+    }
+
+    @Override
+    public void baoCao() {
+        System.out.println("Si quan " + getHoTen() + " bao cao tinh hinh don vi len cap chi huy cao hon.");
     }
 }

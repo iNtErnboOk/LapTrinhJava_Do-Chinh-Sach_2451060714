@@ -1,0 +1,47 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Class Diagram - Quan Ly Bo Doi" id="2SZh1OLwD0BbYOx5sKby">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nhOK2O8f_YSkOysiElge-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;strokeWidth=2;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;&quot;&gt;IAction&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;height:4px;&quot;&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.4;&quot;&gt;+ hienThiThongTin(): void&lt;br&gt;+ thucHienNhiemVu(): void&lt;br&gt;+ huanLuyen(): void&lt;br&gt;+ baoCao(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="145" width="280" x="500" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-1" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;strokeWidth=2;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b style=&quot;font-size:14px;&quot;&gt;BoDoi&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;- maBoDoi: String&lt;br&gt;- hoTen: String&lt;br&gt;- ngaySinh: LocalDate&lt;br&gt;- gioiTinh: String&lt;br&gt;- queQuan: String&lt;br&gt;- soDienThoai: String&lt;br&gt;- ngayNhapNgu: LocalDate&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;+ BoDoi(maBoDoi, hoTen, ngaySinh, gioiTinh, queQuan, soDienThoai, ngayNhapNgu)&lt;br&gt;+ getMaBoDoi(): String / + setMaBoDoi(String): void&lt;br&gt;+ getHoTen(): String / + setHoTen(String): void&lt;br&gt;+ getNgaySinh(): LocalDate / + setNgaySinh(LocalDate): void&lt;br&gt;+ getGioiTinh(): String / + setGioiTinh(String): void&lt;br&gt;+ getQueQuan(): String / + setQueQuan(String): void&lt;br&gt;+ getSoDienThoai(): String / + setSoDienThoai(String): void&lt;br&gt;+ getNgayNhapNgu(): LocalDate / + setNgayNhapNgu(LocalDate): void&lt;br&gt;+ hienThiThongTin(): void&lt;br&gt;+ baoCao(): void&lt;br&gt;&lt;i&gt;+ thucHienNhiemVu(): void {abstract}&lt;/i&gt;&lt;br&gt;&lt;i&gt;+ huanLuyen(): void {abstract}&lt;/i&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="390" width="380" x="450" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;SiQuan&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;- trinhDoChuyenMon: String&lt;br&gt;- chuyenNganh: String&lt;br&gt;- namPhongHam: int&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;+ SiQuan(ma, ten, ngaySinh, gioiTinh, queQuan, sdt, ngayNhapNgu, trinhDo, chuyenNganh, namPhongHam)&lt;br&gt;+ getTrinhDoChuyenMon(): String / + setTrinhDoChuyenMon(String): void&lt;br&gt;+ getChuyenNganh(): String / + setChuyenNganh(String): void&lt;br&gt;+ getNamPhongHam(): int / + setNamPhongHam(int): void&lt;br&gt;+ hienThiThongTin(): void&lt;br&gt;+ thucHienNhiemVu(): void&lt;br&gt;+ huanLuyen(): void&lt;br&gt;+ baoCao(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="250" width="380" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;HaSiQuan&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;- chuyenMonQuanSu: String&lt;br&gt;- thoiGianPhucVu: int&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;+ HaSiQuan(ma, ten, ngaySinh, gioiTinh, queQuan, sdt, ngayNhapNgu, chuyenMon, thoiGian)&lt;br&gt;+ getChuyenMonQuanSu(): String / + setChuyenMonQuanSu(String): void&lt;br&gt;+ getThoiGianPhucVu(): int / + setThoiGianPhucVu(int): void&lt;br&gt;+ hienThiThongTin(): void&lt;br&gt;+ thucHienNhiemVu(): void&lt;br&gt;+ huanLuyen(): void&lt;br&gt;+ baoCao(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="235" width="360" x="460" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;strokeWidth=1.5;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;margin-top:6px;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;BinhSi&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;- loaiQuanNhan: String&lt;br&gt;- thoiHanPhucVu: int&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:6px;line-height:1.35;&quot;&gt;+ BinhSi(ma, ten, ngaySinh, gioiTinh, queQuan, sdt, ngayNhapNgu, loaiQuanNhan, thoiHan)&lt;br&gt;+ getLoaiQuanNhan(): String / + setLoaiQuanNhan(String): void&lt;br&gt;+ getThoiHanPhucVu(): int / + setThoiHanPhucVu(int): void&lt;br&gt;+ hienThiThongTin(): void&lt;br&gt;+ thucHienNhiemVu(): void&lt;br&gt;+ huanLuyen(): void&lt;br&gt;+ baoCao(): void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="235" width="360" x="860" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-16" edge="1" parent="1" source="nhOK2O8f_YSkOysiElge-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 8;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="nhOK2O8f_YSkOysiElge-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-13" edge="1" parent="1" source="nhOK2O8f_YSkOysiElge-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="nhOK2O8f_YSkOysiElge-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="715" />
+              <mxPoint x="640" y="715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-14" edge="1" parent="1" source="nhOK2O8f_YSkOysiElge-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="nhOK2O8f_YSkOysiElge-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nhOK2O8f_YSkOysiElge-15" edge="1" parent="1" source="nhOK2O8f_YSkOysiElge-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="nhOK2O8f_YSkOysiElge-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="715" />
+              <mxPoint x="640" y="715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

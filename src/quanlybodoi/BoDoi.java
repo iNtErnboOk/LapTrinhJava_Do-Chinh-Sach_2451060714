@@ -1,8 +1,8 @@
-package QuanLyBoDoi.src.quanlybodoi;
+package quanlybodoi;
 
 import java.time.LocalDate;
 
-public abstract class BoDoi {
+public abstract class BoDoi implements IAction {
     private String maBoDoi;
     private String hoTen;
     private LocalDate ngaySinh;
@@ -78,8 +78,7 @@ public abstract class BoDoi {
         this.ngayNhapNgu = ngayNhapNgu;
     }
 
-    public abstract void thucHienNhiemVu();
-
+    @Override
     public void hienThiThongTin() {
         System.out.println("Ma bo doi: " + maBoDoi);
         System.out.println("Ho ten: " + hoTen);
@@ -90,12 +89,14 @@ public abstract class BoDoi {
         System.out.println("Ngay nhap ngu: " + ngayNhapNgu);
     }
 
-    public void capNhatThongTin(String hoTen, String queQuan) {
-        this.hoTen = hoTen;
-        this.queQuan = queQuan;
-    }
-
+    @Override
     public void baoCao() {
         System.out.println(hoTen + " dang bao cao cap tren.");
     }
+
+    @Override
+    public abstract void thucHienNhiemVu();
+
+    @Override
+    public abstract void huanLuyen();
 }

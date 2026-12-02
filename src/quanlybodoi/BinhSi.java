@@ -1,4 +1,4 @@
-package QuanLyBoDoi.src.quanlybodoi;
+package quanlybodoi;
 
 import java.time.LocalDate;
 
@@ -7,8 +7,7 @@ public class BinhSi extends BoDoi {
     private int thoiHanPhucVu;
 
     public BinhSi(String ma, String ten, LocalDate ngaySinh, String gioiTinh, String queQuan, String sdt,
-            LocalDate ngayNhapNgu,
-            String loaiQuanNhan, int thoiHan) {
+            LocalDate ngayNhapNgu, String loaiQuanNhan, int thoiHan) {
         super(ma, ten, ngaySinh, gioiTinh, queQuan, sdt, ngayNhapNgu);
         this.loaiQuanNhan = loaiQuanNhan;
         this.thoiHanPhucVu = thoiHan;
@@ -30,20 +29,25 @@ public class BinhSi extends BoDoi {
         this.thoiHanPhucVu = thoiHanPhucVu;
     }
 
-    public void renLuyen() {
-        System.out.println(getHoTen() + " dang ren luyen.");
-    }
-
-    public void thamGiaHuanLuyen() {
-        System.out.println(getHoTen() + " dang tham gia huan luyen.");
-    }
-
-    public void baoCaoCapTren() {
-        System.out.println(getHoTen() + " dang bao cao cap tren.");
+    @Override
+    public void hienThiThongTin() {
+        super.hienThiThongTin();
+        System.out.println("Loai quan nhan: " + loaiQuanNhan);
+        System.out.println("Thoi han phuc vu (thang): " + thoiHanPhucVu);
     }
 
     @Override
     public void thucHienNhiemVu() {
-        System.out.println("Binh si thuc hien nhiem vu duoc giao.");
+        System.out.println("Binh si " + getHoTen() + " dang truc tiep thuc hien nhiem vu duoc giao.");
+    }
+
+    @Override
+    public void huanLuyen() {
+        System.out.println("Binh si " + getHoTen() + " dang tham gia ren luyen the luc va ky thuat chien dau.");
+    }
+
+    @Override
+    public void baoCao() {
+        System.out.println("Binh si " + getHoTen() + " bao cao ket qua thuc hien nhiem vu voi cap tren.");
     }
 }
